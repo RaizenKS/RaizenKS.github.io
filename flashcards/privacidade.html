@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidade do FlashCards</title>
+<style>
+:root { --c:#2B3F8C; --bg:#EDF0F7; --paper:#FFFFFF; --ink:#171D33; --soft:#59617A; --line:#CDD3E2; --link:#2B3F8C; }
+@media (prefers-color-scheme: dark) { :root { --bg:#12151F; --paper:#1F2433; --ink:#EEF1F9; --soft:#A3ACC2; --line:#3A4258; --link:#A9BBFF; } }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.6 Roboto, system-ui, sans-serif; }
+header { background:var(--c); color:#fff; padding:40px 20px 64px; }
+header div { max-width:680px; margin:0 auto; }
+main, footer { max-width:720px; margin:0 auto; }
+header svg { width:88px; height:88px; border-radius:22px; display:block; margin-bottom:16px; }
+header a { color:#fff; }
+h1 { margin:0 0 8px; font-size:34px; line-height:1.2; }
+header p { margin:0; font-size:19px; }
+main { padding:0 20px; margin-top:-36px; }
+section { background:var(--paper); border:1px solid var(--line); border-radius:20px; padding:22px 24px; margin-bottom:16px; }
+h2 { margin:0 0 8px; font-size:21px; line-height:1.3; }
+p { margin:0 0 12px; } ul { margin:0 0 12px; padding-left:22px; } li { margin-bottom:6px; }
+section > :last-child { margin-bottom:0; }
+a { color:var(--link); overflow-wrap:anywhere; }
+footer { padding:8px 24px 40px; color:var(--soft); font-size:15px; }
+:focus-visible { outline:3px solid currentColor; outline-offset:3px; }
+</style>
+</head>
+<body>
+<header><div>
+  <h1>Política de privacidade</h1>
+  <p><a href="./">FlashCards</a> · atualizada em 18 de dezembro de 2026</p>
+</div></header>
+<main>
+  <section>
+    <h2>Resumo</h2>
+    <p>Seus flashcards ficam no seu celular. Eles só vão para a internet se você ligar o backup, e nesse caso vão para a sua própria conta. O app não tem servidor próprio, anúncios nem ferramentas de rastreamento, e o desenvolvedor não recebe seus dados.</p>
+  </section>
+  <section>
+    <h2>O que fica no celular</h2>
+    <ul>
+      <li>Pastas, textos, imagens e áudios que você adiciona aos flashcards.</li>
+      <li>Se você entrar em uma conta: o e-mail da conta Google ou o nome de usuário do GitHub, para mostrar qual conta está ligada, e a autorização de acesso, guardada de forma criptografada. O app nunca vê sua senha.</li>
+    </ul>
+    <p>O microfone só é usado quando você grava um áudio. A câmera só é aberta quando você escolhe tirar uma foto.</p>
+    <p>Se o backup do próprio Android estiver ligado no seu aparelho, o sistema pode incluir os textos do app nele. Isso é controlado nas configurações do celular.</p>
+  </section>
+  <section>
+    <h2>Dados do Google</h2>
+    <p>Esta parte só vale se você escolher entrar com o Google Drive.</p>
+    <ul>
+      <li><b>Acesso:</b> o app pede a permissão <code>drive.file</code>, que alcança somente os arquivos criados pelo próprio app ou abertos com ele. Ele não vê o restante do seu Drive. O app também lê o e-mail da conta.</li>
+      <li><b>Uso:</b> os arquivos servem para salvar, sincronizar e restaurar seus flashcards. O e-mail serve para mostrar na tela qual conta está ligada.</li>
+      <li><b>Armazenamento:</b> os flashcards ficam na pasta FlashCards do seu Drive e no seu celular. O e-mail fica só no celular.</li>
+      <li><b>Compartilhamento:</b> nenhum dado do Google é vendido, usado em anúncios ou enviado ao desenvolvedor ou a terceiros.</li>
+    </ul>
+    <p>O uso de informações recebidas das APIs do Google segue a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de uso limitado.</p>
+  </section>
+  <section>
+    <h2>Dados do GitHub</h2>
+    <p>Esta parte só vale se você escolher entrar com o GitHub. O app lê seu nome de usuário e guarda o backup em um repositório privado chamado <code>flashcards-backup</code>. A permissão do GitHub vale para todos os seus repositórios, mas o app usa somente esse.</p>
+  </section>
+  <section>
+    <h2>Como apagar seus dados</h2>
+    <ul>
+      <li><b>No celular:</b> apague os cartões no app ou desinstale o FlashCards.</li>
+      <li><b>No Google Drive:</b> apague a pasta FlashCards e esvazie a lixeira.</li>
+      <li><b>No GitHub:</b> apague o repositório <code>flashcards-backup</code>.</li>
+    </ul>
+    <p>“Sair da conta” desliga o backup e apaga a autorização do celular, mas mantém o backup já feito. Para cancelar a permissão por completo, use as <a href="https://myaccount.google.com/connections">conexões da conta Google</a> ou os <a href="https://github.com/settings/applications">aplicativos autorizados do GitHub</a>.</p>
+  </section>
+  <section>
+    <h2>Mudanças e contato</h2>
+    <p>Se esta política mudar, a nova versão será publicada nesta página com a data atualizada.</p>
+    <p>Dúvidas: <a href="mailto:dieguinhoxx6@gmail.com">dieguinhoxx6@gmail.com</a></p>
+  </section>
+</main>
+<footer><a href="./">Voltar para a página do FlashCards</a></footer>
+</body>
+</html>
