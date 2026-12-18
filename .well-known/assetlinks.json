@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.raizenks.calculadoravendas",
+        "sha256_cert_fingerprints": ["C0:93:57:F3:6B:66:4C:E7:90:F2:6E:59:6B:91:F4:D3:E1:AA:B6:44:47:E8:30:05:CD:29:D1:52:16:48:5E:ED"]
+      }
+    }]
